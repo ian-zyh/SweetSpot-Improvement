@@ -1,0 +1,17 @@
+# Python 3.11+ (recommended, e.g. a Mac's Python): current releases, all with prebuilt wheels.
+numpy>=2;               python_version >= "3.11"
+scipy>=1.14;            python_version >= "3.11"
+matplotlib>=3.9;        python_version >= "3.11"
+cvxpy>=1.6;             python_version >= "3.11"
+sfs>=0.6.3;             python_version >= "3.11"
+
+# Python 3.10 only: sfs 0.6.2 needs numpy<2 and matplotlib<3.9,
+# and you must also `export NUMPY_EXPERIMENTAL_DTYPE_API=1`.
+numpy==1.26.4;          python_version < "3.11"
+scipy==1.13.1;          python_version < "3.11"
+matplotlib==3.8.4;      python_version < "3.11"
+cvxpy==1.5.3;           python_version < "3.11"
+sfs==0.6.2;             python_version < "3.11"
+
+ecos        # fast fallback solver used by SWEET-SPS (no longer bundled with cvxpy)
+jupyter
